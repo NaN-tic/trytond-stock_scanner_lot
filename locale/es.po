@@ -77,3 +77,53 @@ msgstr "Siempre"
 msgctxt "selection:stock.configuration,scanner_lot_creation:"
 msgid "Search reference & create"
 msgstr "Buscar referencia y crear"
+
+msgctxt "field:stock.configuration.scanner_lot_creation,scanner_lot_creation:"
+msgid "Lot Creation"
+msgstr "Creación de lotes"
+
+msgctxt "field:stock.shipment.in,scanned_lot_ref:"
+msgid "Supplier Lot Ref."
+msgstr "Ref. de lote del proveedor"
+
+msgctxt "field:stock.shipment.in.return,scanned_lot_ref:"
+msgid "Supplier Lot Ref."
+msgstr "Ref. de lote del proveedor"
+
+msgctxt "field:stock.shipment.out,scanned_lot_ref:"
+msgid "Supplier Lot Ref."
+msgstr "Ref. de lote del proveedor"
+
+msgctxt "field:stock.shipment.out.return,scanned_lot_ref:"
+msgid "Supplier Lot Ref."
+msgstr "Ref. de lote del proveedor"
+
+msgctxt "help:stock.configuration,scanner_lot_creation:"
+msgid ""
+"If set to \"Search reference & create\" the system will search the reference"
+" introduced in the lot and will create one if its not found. If set to "
+"\"Always\" it will create a lot even if one with thesame number exists."
+msgstr ""
+"Si selecciona «Buscar referencia y crear», el sistema buscará el lote con la"
+" referencia introducida y lo creará si no lo encuentra. Si selecciona "
+"«Siempre», creará un lote aunque ya exista uno con el mismo número."
+
+msgctxt "help:stock.shipment.in,scanned_lot_ref:"
+msgid "Supplier's lot reference."
+msgstr "Referencia del lote del proveedor."
+
+msgctxt "help:stock.shipment.in.return,scanned_lot_ref:"
+msgid "Supplier's lot reference."
+msgstr "Referencia del lote del proveedor."
+
+msgctxt "help:stock.shipment.out,scanned_lot_ref:"
+msgid "Supplier's lot reference."
+msgstr "Referencia del lote del proveedor."
+
+msgctxt "help:stock.shipment.out.return,scanned_lot_ref:"
+msgid "Supplier's lot reference."
+msgstr "Referencia del lote del proveedor."
+
+msgctxt "model:stock.configuration.scanner_lot_creation,string:"
+msgid "Stock Configuration Scanner Lot Creation"
+msgstr "Configuración de la creación de lotes con escáner"
