@@ -71,4 +71,56 @@ msgstr "Sempre"
 
 msgctxt "selection:stock.configuration,scanner_lot_creation:"
 msgid "Search reference & create"
-msgstr "Cerca referencia i crea"
+msgstr "Cerca referència i crea"
+
+msgctxt "field:stock.configuration.scanner_lot_creation,scanner_lot_creation:"
+msgid "Lot Creation"
+msgstr "Creació de lots"
+
+msgctxt "field:stock.shipment.in,scanned_lot_number:"
+msgid "Scanned Lot Number"
+msgstr "Número de lot escanejat"
+
+msgctxt "field:stock.shipment.in.return,scanned_lot_number:"
+msgid "Scanned Lot Number"
+msgstr "Número de lot escanejat"
+
+msgctxt "field:stock.shipment.out,scanned_lot_number:"
+msgid "Scanned Lot Number"
+msgstr "Número de lot escanejat"
+
+msgctxt "field:stock.shipment.out.return,scanned_lot_number:"
+msgid "Scanned Lot Number"
+msgstr "Número de lot escanejat"
+
+msgctxt "help:stock.configuration,scanner_lot_creation:"
+msgid ""
+"If set to \"Search reference & create\" the system will search the reference"
+" introduced in the lot and will create one if it's not found. If set to "
+"\"Always\" it will create a lot even if one with the same number exists. All"
+" this always takes place if a scanned lot is not selected."
+msgstr ""
+"Si selecciones «Cerca referència i crea», el sistema cercarà el lot amb la "
+"referència introduïda i el crearà si no el troba. Si selecciones «Sempre», "
+"crearà un lot encara que ja n'existeixi un amb el mateix número. Aquestes "
+"opcions només s'apliquen si no hi ha cap lot escanejat seleccionat."
+
+msgctxt "help:stock.shipment.in,scanned_lot_number:"
+msgid "Lot number of the lot that will be scanned."
+msgstr "Número del lot que s'escanejarà."
+
+msgctxt "help:stock.shipment.in.return,scanned_lot_number:"
+msgid "Lot number of the lot that will be scanned."
+msgstr "Número del lot que s'escanejarà."
+
+msgctxt "help:stock.shipment.out,scanned_lot_number:"
+msgid "Lot number of the lot that will be scanned."
+msgstr "Número del lot que s'escanejarà."
+
+msgctxt "help:stock.shipment.out.return,scanned_lot_number:"
+msgid "Lot number of the lot that will be scanned."
+msgstr "Número del lot que s'escanejarà."
+
+msgctxt "model:stock.configuration.scanner_lot_creation,string:"
+msgid "Stock Configuration Scanner Lot Creation"
+msgstr "Configuració de la creació de lots amb escàner"
